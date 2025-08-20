@@ -52,32 +52,4 @@
     }
 
     ?>
-    <!--
-</body>
-</html>
-
-
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <title>Calculadora Simples</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<form method="get" action="cad.php">
-    <input type="text" name="Num1" placeholder="Primeiro número">
-    <input type="text" name="Num2" placeholder="Segundo número">
-    <input type="submit" value="Calcular">
-      <select name="Formula">
-        <option value="soma">+</option>
-        <option value="subtracao">-</option>
-        <option value="multiplicacao">*</option>
-        <option value="divisao">/</option>
-    </select>
-</form>
-
-
-</body>
-</html>
+    
